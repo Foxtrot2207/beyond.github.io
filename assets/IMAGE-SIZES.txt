@@ -1,0 +1,40 @@
+BEYOND WEBSITE - IMAGE SIZES (width x height, in pixels)
+Save every photo as .jpg with EXACTLY the file name shown. Replace the placeholder files.
+"Shows at" = size on a normal laptop screen. "Best size" = twice that, so it stays sharp on
+retina/phone screens. Bigger is fine (up to ~2500px wide); smaller will look blurry.
+
+1) HOME PAGE - team photo (the group of people smiling)
+   File: assets/team.jpg
+   Shows at: 750 x 459 (phone: 346 x 212)
+   Minimum:  750 x 459      Best: 1500 x 918   (shape: wide, ratio about 1.63 : 1)
+
+2) ABOUT PAGE - the three people working at laptops (framed photo)
+   File: assets/team-working.jpg   (the SAME file is also used on the Cause page)
+   Shows at: 634 x 353 (laptop)  /  328 x 183 (phone)
+   Minimum:  1280 x 712     Best: 2560 x 1424  (shape: wide, ratio about 1.8 : 1)
+
+3) CAUSE PAGE - the same laptops photo, shown as a tall arch
+   File: assets/team-working.jpg   (same file as above, cropped automatically)
+   Shows at: 526 x 710 (laptop)  /  346 x 480 (phone)
+   It is cut from the wide photo, keeping the left-centre part, so keep the people
+   left of centre. Because the arch is tall, this page needs the Best size above
+   (2560 x 1424) to look sharp. At 1280 x 712 it will look slightly soft.
+
+4) ABOUT PAGE - the two advisors (round photos)
+   Files: assets/team/rania-magdi.jpg   (Dr. Rania Magdi)
+          assets/team/youssef-fares.jpg (Dr. Youssef Fares)
+   Shows at: 73 x 73 circle (phone: 64 x 64)
+   Minimum: 146 x 146       Best: 300 x 300    (MUST be square, face in the middle)
+
+5) ABOUT PAGE - the 9 team members (round photos, replace the initials circles)
+   Files, all in assets/team/ :
+     mariam-hegazy.jpg   raja-aljadea.jpg    essam-mohamed.jpg
+     rawan-omar.jpg      mohamed-fakhr.jpg   lara-el-kholy.jpg
+     malak-ayman.jpg     nada-ehab.jpg       amira.jpg
+   Shows at: 73 x 73 circle (phone: 64 x 64)
+   Minimum: 146 x 146       Best: 300 x 300    (square, face in the middle)
+   If a member's photo file is missing, their initials (MH, RA, ...) show instead.
+   A photo that is not square is cropped to fit the circle, so centre the face.
+
+Not images (no size needed, they are drawn in code and never blur): the courier and
+scooter illustrations, the flowers, the arrows, the "Beyond" logo, and the dashboard previews.
