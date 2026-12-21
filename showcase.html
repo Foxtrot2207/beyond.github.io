@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Showcase — Beyond</title>
+  <link rel="icon" type="image/png" href="./Beyondlogo.png">
+  <meta name="description" content="A thoughtful digital space to discover opportunities, find your people, and move forward." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Beyond — home">Beyond<span class="logo-dot">.</span></a>
+
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" class="nav-link" data-i18n="nav_home">Home</a></li>
+          <li><a href="about.html" class="nav-link" data-i18n="nav_about">About</a></li>
+          <li><a href="cause.html" class="nav-link" data-i18n="nav_cause">Cause</a></li>
+          <li><a href="progression.html" class="nav-link" data-i18n="nav_progression">Progression</a></li>
+          <li><a href="showcase.html" class="nav-link is-active" aria-current="page" data-i18n="nav_showcase">Showcase</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline btn-sm">
+          <span data-i18n="nav_contact">Contact</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <button class="lang-switch" id="lang-switch" type="button" aria-label="Switch language">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c.6 3.5 3 6 6 7M12 5c-.6 3.5-3 6-7 8"/><path d="M13 20l4-9 4 9M14.5 17h5"/></svg>
+          <span id="lang-label">العربية</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="about showcase">
+    <div class="container">
+      <div class="inner">
+
+        <!-- ========== INTRO ========== -->
+        <section class="about-intro">
+          <div class="intro-top">
+            <p class="eyebrow eyebrow--dot" data-i18n="sc_eyebrow">From possibility to reality</p>
+            <span class="micro">/04</span>
+          </div>
+          <h1 class="about-title" data-i18n="sc_title">Meet your next chapter.</h1>
+          <p class="about-lead" data-i18n="sc_lead">A thoughtful digital space to discover opportunities, find your people, and move forward.</p>
+        </section>
+
+        <!-- ========== PREVIEW + DESCRIPTION ========== -->
+        <section class="demo-section">
+          <div class="demo-head">
+            <p class="micro micro--dot" data-i18n="sc_label">Interactive product preview</p>
+            <p class="micro try" aria-hidden="true"><span data-i18n="sc_try">Give it a try</span> ↘</p>
+          </div>
+
+          <div class="demo-grid">
+
+            <!-- ----- Interactive app (product UI: stays English / LTR) ----- -->
+            <div class="demo-col">
+              <div class="demo-app" dir="ltr" lang="en">
+                <div class="d-side" aria-hidden="true">
+                  <span class="d-logo">Beyond</span>
+                  <span class="d-ico">◈</span><span class="d-ico">▦</span><span class="d-ico">◉</span><span class="d-ico">◇</span>
+                  <span class="d-avatar d-avatar--green">A</span>
+                </div>
+
+                <div class="d-main">
+                  <div class="d-top">
+                    <span class="d-kicker d-kicker--orange">Your space to grow</span>
+                    <span class="d-user">Amelia C. <i class="d-avatar d-avatar--orange">A</i></span>
+                  </div>
+
+                  <h3 class="d-title">A little further, every day.</h3>
+                  <p class="d-sub">Good morning, Amelia. What’s your next step?</p>
+
+                  <div class="d-tabs" role="tablist" aria-label="Preview sections">
+                    <button role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" data-tab="overview">Overview</button>
+                    <button role="tab" id="tab-opportunities" aria-controls="panel-opportunities" aria-selected="false" tabindex="-1" data-tab="opportunities">Opportunities</button>
+                    <button role="tab" id="tab-community" aria-controls="panel-community" aria-selected="false" tabindex="-1" data-tab="community">Community</button>
+                  </div>
+
+                  <!-- Overview -->
+                  <div class="d-panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+                    <div class="d-hero">
+                      <div>
+                        <span class="d-kicker">Your journey</span>
+                        <strong>Your potential.<br />A world of possibility.</strong>
+                        <span class="d-small">Let’s find what comes next.</span>
+                      </div>
+                      <svg viewBox="0 0 100 100" aria-hidden="true"><g fill="#df7545"><ellipse cx="50" cy="21" rx="14" ry="19"/><ellipse cx="50" cy="21" rx="14" ry="19" transform="rotate(60 50 50)"/><ellipse cx="50" cy="21" rx="14" ry="19" transform="rotate(120 50 50)"/><ellipse cx="50" cy="21" rx="14" ry="19" transform="rotate(180 50 50)"/><ellipse cx="50" cy="21" rx="14" ry="19" transform="rotate(240 50 50)"/><ellipse cx="50" cy="21" rx="14" ry="19" transform="rotate(300 50 50)"/><circle cx="50" cy="50" r="24"/></g><circle cx="50" cy="50" r="10" fill="#e9d5b6"/></svg>
+                    </div>
+
+                    <div class="d-stats">
+                      <div><b>12</b><span>New opportunities</span></div>
+                      <div><b id="stat-conn">08</b><span>New connections</span></div>
+                      <div><b id="stat-prog">75%</b><span>Profile complete</span><i class="bar"><u id="bar-fill"></u></i></div>
+                    </div>
+
+                    <div class="d-row">
+                      <strong>Picked for you</strong>
+                      <button type="button" class="d-link" data-goto="opportunities">View all ↗</button>
+                    </div>
+                    <div class="d-item">
+                      <span class="d-thumb">✳</span>
+                      <div><b>Creative futures fellowship</b><span>Design Collective · Remote</span></div>
+                      <button type="button" class="d-btn" data-save="fellowship" aria-pressed="false">Save +</button>
+                    </div>
+                  </div>
+
+                  <!-- Opportunities -->
+                  <div class="d-panel" id="panel-opportunities" role="tabpanel" aria-labelledby="tab-opportunities" hidden>
+                    <div class="d-row d-row--first">
+                      <strong>All opportunities</strong>
+                      <span class="d-small d-small--inline"><span id="saved-count">0</span> saved</span>
+                    </div>
+                    <div class="d-item">
+                      <span class="d-thumb">✳</span>
+                      <div><b>Creative futures fellowship</b><span>Design Collective · Remote</span></div>
+                      <button type="button" class="d-btn" data-save="fellowship" aria-pressed="false">Save +</button>
+                    </div>
+                    <div class="d-item">
+                      <span class="d-thumb d-thumb--orange">◐</span>
+                      <div><b>Junior UX research programme</b><span>Studio Nile · Cairo</span></div>
+                      <button type="button" class="d-btn" data-save="ux" aria-pressed="false">Save +</button>
+                    </div>
+                    <div class="d-item">
+                      <span class="d-thumb d-thumb--tan">▲</span>
+                      <div><b>Frontend mentorship cohort</b><span>Open Code Egypt · Hybrid</span></div>
+                      <button type="button" class="d-btn" data-save="mentor" aria-pressed="false">Save +</button>
+                    </div>
+                  </div>
+
+                  <!-- Community -->
+                  <div class="d-panel" id="panel-community" role="tabpanel" aria-labelledby="tab-community" hidden>
+                    <div class="d-row d-row--first">
+                      <strong>People &amp; circles near you</strong>
+                      <span class="d-small d-small--inline"><span id="conn-count">0</span> new today</span>
+                    </div>
+                    <div class="d-item">
+                      <span class="d-thumb d-thumb--orange">M</span>
+                      <div><b>Fresh Graduates Circle</b><span>214 members · Weekly meetups</span></div>
+                      <button type="button" class="d-btn" data-connect="circle" aria-pressed="false">Connect +</button>
+                    </div>
+                    <div class="d-item">
+                      <span class="d-thumb">N</span>
+                      <div><b>Product Design Peers</b><span>98 members · Online</span></div>
+                      <button type="button" class="d-btn" data-connect="peers" aria-pressed="false">Connect +</button>
+                    </div>
+                    <div class="d-item">
+                      <span class="d-thumb d-thumb--tan">R</span>
+                      <div><b>First-Job Stories</b><span>156 members · Monthly talks</span></div>
+                      <button type="button" class="d-btn" data-connect="stories" aria-pressed="false">Connect +</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="demo-caption" data-i18n="sc_caption">Explore the tabs and save an opportunity — this preview is interactive.</p>
+            </div>
+
+            <!-- ----- Description panel ----- -->
+            <aside class="panel">
+              <span class="panel-pill" data-i18n="sc_pill">Designed for what’s next</span>
+              <h2 class="panel-title" data-i18n-html="sc_h2">One space.<br />More possibilities.</h2>
+              <p class="panel-lead" data-i18n="sc_pl">A personal starting point for life beyond graduation. Simple, supportive, and built around you.</p>
+
+              <ol class="steps">
+                <li><span class="step-n">01</span><div><h3 data-i18n="sc_s1t">Discover your direction</h3><p data-i18n="sc_s1p">Curated opportunities that match your interests and ambitions.</p></div></li>
+                <li><span class="step-n">02</span><div><h3 data-i18n="sc_s2t">Find your people</h3><p data-i18n="sc_s2p">Connect with a community navigating the same next steps.</p></div></li>
+                <li><span class="step-n">03</span><div><h3 data-i18n="sc_s3t">See your growth</h3><p data-i18n="sc_s3p">Small milestones that make your progress feel real.</p></div></li>
+              </ol>
+
+              <ul class="chips">
+                <li>React</li>
+                <li data-i18n="sc_c2">Responsive design</li>
+                <li data-i18n="sc_c3">Accessible by design</li>
+              </ul>
+            </aside>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo logo--small" aria-label="Beyond — home">Beyond<span class="logo-dot">.</span></a>
+        <p data-i18n-html="footer_tag">A graduation project.<br />A beginning, not an ending.</p>
+      </div>
+
+      <a href="contact.html" class="footer-cta"><span data-i18n="footer_cta">Here’s to what comes next.</span><span class="arrow" aria-hidden="true">↗</span></a>
+
+      <div class="footer-meta">
+        <a href="contact.html"><span data-i18n="footer_link">Let’s make a connection</span> ↗</a>
+        <p data-i18n="footer_copy">© 2025 Beyond. Made with intention.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* Arabic strings for this page — draft translations, have a native speaker review them.
+       The interactive preview itself is product UI and intentionally stays in English. */
+    window.pageTranslations = {
+      sc_eyebrow: "من الاحتمال إلى الواقع",
+      sc_title: "قابل فصلك التالي.",
+      sc_lead: "مساحة رقمية مدروسة لاكتشاف الفرص، وإيجاد أشخاصك، والمضي قدمًا.",
+      sc_label: "معاينة تفاعلية للمنتج",
+      sc_try: "جرّبها",
+      sc_caption: "استكشف التبويبات واحفظ فرصة — هذه المعاينة تفاعلية.",
+      sc_pill: "صُمم لما هو قادم",
+      sc_h2: "مساحة واحدة.<br />إمكانات أكثر.",
+      sc_pl: "نقطة انطلاق شخصية للحياة بعد التخرّج. بسيطة وداعمة ومبنية حولك.",
+      sc_s1t: "اكتشف اتجاهك",
+      sc_s1p: "فرص منتقاة تناسب اهتماماتك وطموحاتك.",
+      sc_s2t: "جد أشخاصك",
+      sc_s2p: "تواصل مع مجتمع يسير في الخطوات التالية نفسها.",
+      sc_s3t: "شاهد نموّك",
+      sc_s3p: "إنجازات صغيرة تجعل تقدّمك ملموسًا.",
+      sc_c2: "تصميم متجاوب",
+      sc_c3: "متاح للجميع بالتصميم"
+    };
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

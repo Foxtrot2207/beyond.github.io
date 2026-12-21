@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Beyond</title>
+  <link rel="icon" type="image/png" href="./Beyondlogo.png">
+  <meta name="description" content="Meet the people behind Beyond: different minds, shared purpose." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Beyond — home">Beyond<span class="logo-dot">.</span></a>
+
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" class="nav-link" data-i18n="nav_home">Home</a></li>
+          <li><a href="about.html" class="nav-link is-active" aria-current="page" data-i18n="nav_about">About</a></li>
+          <li><a href="cause.html" class="nav-link" data-i18n="nav_cause">Cause</a></li>
+          <li><a href="progression.html" class="nav-link" data-i18n="nav_progression">Progression</a></li>
+          <li><a href="showcase.html" class="nav-link" data-i18n="nav_showcase">Showcase</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline btn-sm">
+          <span data-i18n="nav_contact">Contact</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <button class="lang-switch" id="lang-switch" type="button" aria-label="Switch language">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c.6 3.5 3 6 6 7M12 5c-.6 3.5-3 6-7 8"/><path d="M13 20l4-9 4 9M14.5 17h5"/></svg>
+          <span id="lang-label">العربية</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="about">
+    <div class="container">
+      <div class="inner">
+
+        <!-- ========== INTRO ========== -->
+        <section class="about-intro">
+          <div class="intro-top">
+            <p class="eyebrow eyebrow--dot" data-i18n="a_eyebrow">The people behind Beyond</p>
+            <span class="micro">/01</span>
+          </div>
+          <h1 class="about-title" data-i18n="a_title">Different minds. Shared purpose.</h1>
+          <p class="about-lead" data-i18n="a_lead">Eleven perspectives, countless conversations, and one belief: together, we can go further.</p>
+        </section>
+
+        <!-- ========== OUR STORY ========== -->
+        <section class="about-story">
+          <figure class="story-figure">
+            <div class="frame">
+              <!-- Replace: assets/team-working.jpg -->
+              <img src="assets/team-working.jpg" alt="Three team members working together on laptops" />
+            </div>
+            <figcaption class="quote" data-i18n="a_quote">“The best things we make are the things we make together.”</figcaption>
+          </figure>
+
+          <div class="story-body">
+            <p class="micro" data-i18n="a_story_eyebrow">Our story</p>
+            <h2 class="about-h2" data-i18n-html="a_story_title">It started with<br />a simple “what if?”</h2>
+            <p data-i18n="a_p1">What if our graduation project could be more than a final submission? What if it could become a space for connection, growth, and meaningful change?</p>
+            <p data-i18n="a_p2">That question brought us together. We’re a team of 9 partners, exploring how thoughtful digital experiences can alter human experiences.</p>
+            <p data-i18n="a_p3">Beyond is a celebration of everything we’ve learned — and everything we’re still curious about.</p>
+          </div>
+        </section>
+
+        <!-- ========== TEAM ========== -->
+        <section class="team">
+          <p class="micro" data-i18n="t_eyebrow">The people who make it possible</p>
+          <h2 class="team-title" data-i18n="t_title">Better, together.</h2>
+
+          <div class="advisors">
+            <div class="person person--advisor">
+              <img class="avatar avatar--photo" src="assets/team/rania-magdi.jpg" alt="Dr. Rania Magdi" />
+              <div>
+                <h3 data-i18n="n_rania">Dr. Rania Magdi</h3>
+                <p data-i18n="role_mentor">Faculty mentor</p>
+              </div>
+            </div>
+            <div class="person person--advisor">
+              <img class="avatar avatar--photo" src="assets/team/youssef-fares.jpg" alt="Dr. Youssef Fares" />
+              <div>
+                <h3 data-i18n="n_youssef">Dr. Youssef Fares</h3>
+                <p data-i18n="role_advisor">Project advisor</p>
+              </div>
+            </div>
+          </div>
+
+          <ul class="members">
+            <li class="person"><span class="avatar avatar--ux" aria-hidden="true"><img src="assets/team/mariam-hegazy.jpg" alt="Mariam Hegazy" width="146" height="146" loading="lazy" onerror="this.remove()" /></span><div><h3 data-i18n="n_mh">Mariam Hegazy</h3><p data-i18n="role_ux">UX Researcher</p></div></li>
+            <li class="person"><span class="avatar avatar--pd" aria-hidden="true"><img src="assets/team/raja-aljadea.jpg" alt="Raja AlJadea" width="146" height="146" loading="lazy" onerror="this.remove()" /></span><div><h3 data-i18n="n_ra">Raja AlJadea</h3><p data-i18n="role_pd">Product Designer</p></div></li>
+            <li class="person"><span class="avatar avatar--fe" aria-hidden="true"><img src="assets/team/essam-mohamed.jpg" alt="Essam Mohamed" width="146" height="146" loading="lazy" onerror="this.remove()" /></span><div><h3 data-i18n="n_em">Essam Mohamed</h3><p data-i18n="role_fe">Frontend Developer</p></div></li>
+
+            <li class="person"><span class="avatar avatar--ux" aria-hidden="true"><img src="assets/team/rawan-omar.jpg" alt="Rawan Omar" width="146" height="146" loading="lazy" onerror="this.remove()" /></span><div><h3 data-i18n="n_ro">Rawan Omar</h3><p data-i18n="role_ux">UX Researcher</p></div></li>
+            <li class="person"><span class="avatar avatar--pd" aria-hidden="true"><img src="assets/team/mohamed-fakhr.jpg" alt="Mohamed Fakhr" width="146" height="146" loading="lazy" onerror="this.remove()" /></span><div><h3 data-i18n="n_mf">Mohamed Fakhr</h3><p data-i18n="role_pd">Product Designer</p></div></li>
+            <li class="person"><span class="avatar avatar--fe" aria-hidden="true"><img src="assets/team/lara-el-kholy.jpg" alt="Lara El-Kholy" width="146" height="146" loading="lazy" onerror="this.remove()" /></span><div><h3 data-i18n="n_le">Lara El-Kholy</h3><p data-i18n="role_fe">Frontend Developer</p></div></li>
+
+            <li class="person"><span class="avatar avatar--ux" aria-hidden="true"><img src="assets/team/malak-ayman.jpg" alt="Malak Ayman" width="146" height="146" loading="lazy" onerror="this.remove()" /></span><div><h3 data-i18n="n_ma">Malak Ayman</h3><p data-i18n="role_ux">UX Researcher</p></div></li>
+            <li class="person"><span class="avatar avatar--pd" aria-hidden="true"><img src="assets/team/nada-ehab.jpg" alt="Nada Ehab" width="146" height="146" loading="lazy" onerror="this.remove()" /></span><div><h3 data-i18n="n_ne">Nada Ehab</h3><p data-i18n="role_pd">Product Designer</p></div></li>
+            <li class="person"><span class="avatar avatar--fe" aria-hidden="true"><img src="assets/team/amira.jpg" alt="Amira" width="146" height="146" loading="lazy" onerror="this.remove()" /></span><div><h3 data-i18n="n_am">Amira</h3><p data-i18n="role_fe">Frontend Developer</p></div></li>
+          </ul>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo logo--small" aria-label="Beyond — home">Beyond<span class="logo-dot">.</span></a>
+        <p data-i18n-html="footer_tag">A graduation project.<br />A beginning, not an ending.</p>
+      </div>
+
+      <a href="contact.html" class="footer-cta"><span data-i18n="footer_cta">Here’s to what comes next.</span><span class="arrow" aria-hidden="true">↗</span></a>
+
+      <div class="footer-meta">
+        <a href="contact.html"><span data-i18n="footer_link">Let’s make a connection</span> ↗</a>
+        <p data-i18n="footer_copy">© 2025 Beyond. Made with intention.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* Arabic strings that only exist on this page (merged into the shared dictionary).
+       Draft translations: have a native speaker review them. */
+    window.pageTranslations = {
+      a_eyebrow: "الأشخاص وراء Beyond",
+      a_title: "عقول مختلفة. وهدف مشترك.",
+      a_lead: "أحد عشر منظورًا، وحوارات لا تُحصى، وإيمان واحد: معًا نستطيع الذهاب أبعد.",
+      a_quote: "«أجمل ما نصنعه هو ما نصنعه معًا.»",
+      a_story_eyebrow: "قصتنا",
+      a_story_title: "بدأ الأمر<br />بسؤال بسيط: «ماذا لو؟»",
+      a_p1: "ماذا لو كان مشروع تخرّجنا أكثر من مجرد تسليم نهائي؟ ماذا لو أصبح مساحة للتواصل والنمو والتغيير الهادف؟",
+      a_p2: "جمعنا هذا السؤال معًا. نحن فريق من 9 شركاء نستكشف كيف يمكن للتجارب الرقمية المدروسة أن تغيّر التجارب الإنسانية.",
+      a_p3: "Beyond هو احتفاء بكل ما تعلّمناه — وبكل ما لا يزال يثير فضولنا.",
+      t_eyebrow: "الأشخاص الذين جعلوا ذلك ممكنًا",
+      t_title: "نصبح أفضل معًا.",
+      role_mentor: "المشرفة الأكاديمية",
+      role_advisor: "مستشار المشروع",
+      role_ux: "باحث تجربة المستخدم",
+      role_pd: "مصمم منتجات",
+      role_fe: "مطوّر واجهات أمامية",
+      n_rania: "د. رانيا مجدي",
+      n_youssef: "د. يوسف فارس",
+      n_mh: "مريم حجازي",
+      n_ra: "رجا الجديع",
+      n_em: "عصام محمد",
+      n_ro: "روان عمر",
+      n_mf: "محمد فخر",
+      n_le: "لارا الخولي",
+      n_ma: "ملك أيمن",
+      n_ne: "ندى إيهاب",
+      n_am: "أميرة"
+    };
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

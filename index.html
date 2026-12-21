@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beyond — A graduation project</title>
+  <link rel="icon" type="image/png" href="./Beyondlogo.png">
+  <meta name="description" content="Beyond is a graduation project shaped by collaboration, intention, and a desire to make a difference." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Beyond — home">Beyond<span class="logo-dot">.</span></a>
+
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" class="nav-link is-active" data-i18n="nav_home">Home</a></li>
+          <li><a href="about.html" class="nav-link" data-i18n="nav_about">About</a></li>
+          <li><a href="cause.html" class="nav-link" data-i18n="nav_cause">Cause</a></li>
+          <li><a href="progression.html" class="nav-link" data-i18n="nav_progression">Progression</a></li>
+          <li><a href="showcase.html" class="nav-link" data-i18n="nav_showcase">Showcase</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline btn-sm">
+          <span data-i18n="nav_contact">Contact</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <button class="lang-switch" id="lang-switch" type="button" aria-label="Switch language">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c.6 3.5 3 6 6 7M12 5c-.6 3.5-3 6-7 8"/><path d="M13 20l4-9 4 9M14.5 17h5"/></svg>
+          <span id="lang-label">العربية</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <div class="container hero-inner">
+
+        <svg class="hero-art hero-art--left" viewBox="0 0 120 170" aria-hidden="true" fill="none" stroke="#5A1D0C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <!-- helmet -->
+          <path d="M18 38c0-16 10-27 26-27 14 0 22 10 22 22v6H18z" fill="#DF7545"/>
+          <path d="M30 22c6-5 18-6 26 0"/>
+          <!-- face -->
+          <path d="M24 44c2 18 8 28 20 28 12 0 17-10 18-26" fill="#E8855A"/>
+          <path d="M34 54q5 4 10 0" />
+          <!-- torso -->
+          <path d="M20 82l30-12 30 24-8 44-34 8z" fill="#B2BE82"/>
+          <path d="M40 84l8 7 10-9"/>
+          <!-- box -->
+          <path d="M28 106l32-14 20 28-34 16z" fill="#DF7545"/>
+          <path d="M44 99l23 29M32 118l32-12"/>
+          <!-- legs / arm -->
+          <path d="M26 138v28M42 148l6 18M80 94l28 30"/>
+        </svg>
+
+        <svg class="hero-art hero-art--right" viewBox="0 0 190 160" aria-hidden="true" fill="none" stroke="#5A1D0C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <!-- box -->
+          <path d="M44 10l88 4-3 52-88-4z" fill="#DF7545"/>
+          <path d="M72 28h30M87 14v34" />
+          <!-- body -->
+          <path d="M60 66l74 4 12 34-92-6z" fill="#B2BE82"/>
+          <path d="M60 66l-26 36" />
+          <!-- handle -->
+          <path d="M146 30l24 4 8 22-16 2M138 52l30 4 8 24" />
+          <!-- wheels -->
+          <circle cx="32" cy="124" r="29" fill="none"/><circle cx="32" cy="124" r="19" fill="none"/>
+          <circle cx="160" cy="132" r="29" fill="none"/><circle cx="160" cy="132" r="19" fill="none"/>
+        </svg>
+
+        <p class="eyebrow eyebrow--dot" data-i18n="hero_eyebrow">A graduation project. A new perspective.</p>
+
+        <h1 class="hero-title">
+          <span data-i18n="hero_h1a">Good things happen when we go</span>
+          <em class="accent" data-i18n="hero_h1b">beyond</em><span class="accent-dot">.</span>
+        </h1>
+
+        <p class="hero-copy" data-i18n-html="hero_copy">
+          Beyond the familiar. Beyond the expected.<br />
+          We’re a team of curious minds turning meaningful ideas into<br />
+          thoughtful experiences. This is our journey, and you’re part of it.
+        </p>
+
+        <div class="hero-actions">
+          <a href="about.html" class="btn btn-solid"><span data-i18n="hero_cta1">Meet Beyond</span><span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="progression.html" class="btn btn-outline"><span data-i18n="hero_cta2">Our progression</span><span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="contact.html" class="btn btn-text"><span data-i18n="hero_cta3">Let’s connect</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STRIP ========== -->
+    <div class="container">
+      <div class="strip">
+        <span class="micro" data-i18n="strip_left">Made with purpose. Built to connect.</span>
+        <a href="#story" class="strip-link"><span data-i18n="strip_mid">A little more about us</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+        </a>
+        <span class="micro strip-right"><span data-i18n="strip_right">Est. 2026</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#DF7545" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg>
+        </span>
+      </div>
+    </div>
+
+    <!-- ========== STORY ========== -->
+    <section class="story" id="story">
+      <div class="container story-inner">
+        <div class="story-text">
+          <p class="micro" data-i18n="story_eyebrow">The story is not yet over</p>
+          <h2 class="story-title" data-i18n-html="story_title">A shared curiosity.<br />A bigger possibility.</h2>
+          <p class="story-copy" data-i18n-html="story_copy">
+            We believe the best ideas start with a simple question: what if?<br />
+            Beyond is our answer — a graduation project shaped by<br />
+            collaboration, intention, and a desire to make a difference.
+          </p>
+          <a href="about.html" class="btn btn-text btn-text--small"><span data-i18n="story_cta">Get to know our story</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+
+        <figure class="story-photo">
+          <!-- Replace with the real team photo: place it at assets/team.jpg -->
+          <img src="assets/team.jpg" alt="The Beyond team smiling together" />
+          <svg class="flower" viewBox="0 0 100 100" aria-hidden="true">
+            <g fill="#B2BE82">
+              <circle cx="50" cy="20" r="17"/><circle cx="76" cy="35" r="17"/><circle cx="76" cy="65" r="17"/>
+              <circle cx="50" cy="80" r="17"/><circle cx="24" cy="65" r="17"/><circle cx="24" cy="35" r="17"/>
+              <circle cx="50" cy="50" r="22"/>
+            </g>
+            <circle cx="50" cy="50" r="11" fill="#F0E2CA"/>
+          </svg>
+          <figcaption class="photo-tag"><span class="tag-dot"></span><span data-i18n="story_tag">Many minds. One shared vision.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== MORE TO THE STORY ========== -->
+    <section class="more">
+      <div class="container">
+        <div class="more-head">
+          <h2 class="more-title" data-i18n="more_title">There’s more to the story.</h2>
+          <a href="about.html" class="micro more-link"><span data-i18n="more_link">Follow your curiosity</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="cards">
+          <a href="cause.html" class="card">
+            <span class="card-num">01 /</span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+            <h3 data-i18n="c1_title">The why behind it.</h3>
+            <p data-i18n="c1_text">The people and purpose that move us forward.</p>
+            <span class="micro card-label" data-i18n="c1_label">Cause</span>
+          </a>
+          <a href="progression.html" class="card">
+            <span class="card-num">02 /</span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+            <h3 data-i18n="c2_title">Small steps. Real progress.</h3>
+            <p data-i18n="c2_text">From the first question to the final experience.</p>
+            <span class="micro card-label" data-i18n="c2_label">Progression</span>
+          </a>
+          <a href="showcase.html" class="card">
+            <span class="card-num">03 /</span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+            <h3 data-i18n="c3_title">Ideas, brought to life.</h3>
+            <p data-i18n="c3_text">Explore what we made, and how it works.</p>
+            <span class="micro card-label" data-i18n="c3_label">Showcase</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo logo--small" aria-label="Beyond — home">Beyond<span class="logo-dot">.</span></a>
+        <p data-i18n-html="footer_tag">A graduation project.<br />A beginning, not an ending.</p>
+      </div>
+
+      <a href="contact.html" class="footer-cta"><span data-i18n="footer_cta">Here’s to what comes next.</span><span class="arrow" aria-hidden="true">↗</span></a>
+
+      <div class="footer-meta">
+        <a href="contact.html"><span data-i18n="footer_link">Let’s make a connection</span> ↗</a>
+        <p data-i18n="footer_copy">© 2026 Beyond. Made with intention.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
